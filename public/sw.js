@@ -1,6 +1,6 @@
 'use strict';
 // Only public, non-user-specific assets. Never cache PHP, API, downloads, or POSTs.
-const CACHE='oilpixels-mobile-0.1.1-static-v1';
+const CACHE='oilpixels-mobile-0.1.2-mobile-alpha-static-v1';
 const ASSETS=['offline.html','manifest.webmanifest','assets/style.css','assets/mobile.css','assets/app.js','assets/mobile.js','assets/icons/icon-192.png','assets/icons/icon-512.png','assets/icons/maskable-512.png','assets/icons/apple-touch-icon.png'];
 const scope=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(path=>new URL(path,scope).href));

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 require_once __DIR__.'/Engineering.php';
 require_once __DIR__.'/Advanced.php';
-const VERSION='0.1.1-mobile-alpha';
+const VERSION='0.1.2-mobile-alpha';
 const CONFIG=__DIR__.'/../storage/config.php';
 ini_set('display_errors','0');
 ini_set('session.use_strict_mode','1');

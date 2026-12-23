@@ -1,6 +1,14 @@
 # Oil Pixels — Open Petroleum Engineering Suite
 
-**v0.1.0-alpha · Self-hosted PHP/MySQL research prototype**
+**v0.1.2-mobile-alpha · Self-hosted PHP/MySQL mobile research prototype**
+
+[Release history](CHANGELOG.md) · [Version checks](CONTRIBUTING.md#release-checks)
+
+### Updating from 0.1.1-mobile-alpha
+
+This maintenance release aligns the application version, citation, documentation and PWA cache. It adds a consistency test and excludes local settings and exports from source control and container builds. All calculation code and database tables are unchanged. Existing saved runs retain their original version.
+
+Back up the database and private configuration. Deploy the updated application files, preserving `storage/config.php` and the existing database. Skip the installer. Reload the app online to let the service worker refresh. The header should display `0.1.2-mobile-alpha`.
 
 Oil Pixels extends the concept of the original ODHM Digital Oil Field project (https://www.odhm86.com/DigitalOilField/) into an integrated, open-source engineering workbench. This release is new code based on the project concept and the supplied `IPR_COURSE_INFLOW_OUTFLOW.ipynb` numerical workflow; it is not a copy of the original server-side application. The source notebook is not redistributed. No credentials, private data, or paywalled papers are included.
 
@@ -72,6 +80,7 @@ Docker commands are provided but were not executed in the generation environment
 ```sh
 find . -name '*.php' -exec php -l {} \;
 php tests/run.php
+php tests/release.php
 ```
 
 To inspect installation checks without MySQL, run `php -S 127.0.0.1:8080 -t public` and visit `/install.php`. This development server must not be used in production. The generated environment had PHP CLI but no `pdo_mysql` extension, database server or Docker; complete database integration and browser-based end-to-end tests are still required. See `docs/VALIDATION.md`.
@@ -86,9 +95,9 @@ The new scripts have a **provisional MIT license** (see LICENSE), chosen as a si
 
 This alpha is for engineering research, education and software development. Independent verification against measured PVT/flow data and reference software is mandatory before operational use. It is not a replacement for commercial simulators yet.
 
-## Mobile edition (0.1.1-mobile-alpha)
+## Mobile features introduced in 0.1.1-mobile-alpha
 
-This release adds a mobile-first responsive interface and a Progressive Web App (PWA). It does not change the database schema or scientific calculation algorithms from 0.1.0-alpha. All engineering calculations and persistent data remain on the PHP/MySQL server. Internet or local network access to the HTTPS server is required to work; the offline screen provides reconnection guidance only. Static assets are cached; authenticated HTML, API data, downloads and POST requests are never placed in the service worker cache.
+The 0.1.1 mobile release added a mobile-first responsive interface and a Progressive Web App (PWA). It does not change the database schema or scientific calculation algorithms from 0.1.0-alpha. All engineering calculations and persistent data remain on the PHP/MySQL server. Internet or local network access to the HTTPS server is required to work; the offline screen provides reconnection guidance only. Static assets are cached; authenticated HTML, API data, downloads and POST requests are never placed in the service worker cache.
 
 ### New installation
 

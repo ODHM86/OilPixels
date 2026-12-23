@@ -1,5 +1,29 @@
-/storage/config.php
-/storage/install-*
-.env
-*.sql.gz
+# Local web application state and credentials
+.env*
+!/.env.example
+/storage/*
+!/storage/.htaccess
+*.pem
+*.key
+*.p12
+*.pfx
 *.log
+*.tmp
+*.bak
+.DS_Store
+
+# Field exports, local databases and release archives
+/backups/
+/exports/
+/uploads/
+*.sql
+!/database/schema.sql
+*.sql.gz
+*.sqlite*
+*.csv
+!/examples/daily_production.csv
+!/examples/gr_log.csv
+oilpixels-run-*.json
+*.zip
+*.bundle
+*.tar.gz
