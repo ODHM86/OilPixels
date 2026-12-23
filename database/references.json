@@ -1,0 +1,18 @@
+[
+ ["Vogel IPR","Vogel, J.V. (1968). Inflow Performance Relationships for Solution-Gas Drive Wells. SPE-1476-PA.","https://doi.org/10.2118/1476-PA","Analytical checks"],
+ ["Standing PVT","Standing, M.B. (1947). A Pressure-Volume-Temperature Correlation for Mixtures of California Oils and Gases. API Drilling and Production Practice.","https://www.ihsenergy.ca/support/documentation_ca/WellTest/content/html_files/reference_materials/calculations_correlations/oil_correlations.htm","Empirical; laboratory matching pending"],
+ ["Vasquez–Beggs","Vasquez, M. and Beggs, H.D. (1980). Correlations for Fluid Physical Property Prediction. SPE-6719-PA.","https://doi.org/10.2118/6719-PA","Viscosity pressure correction; benchmark pending"],
+ ["Beggs–Robinson","Beggs, H.D. and Robinson, J.R. (1975). Estimating the Viscosity of Crude Oil Systems. SPE-5434-PA.","https://doi.org/10.2118/5434-PA","Empirical; benchmark pending"],
+ ["Lee gas viscosity","Lee, A.L., Gonzalez, M.H. and Eakin, B.E. (1966). The Viscosity of Natural Gases. SPE-1340-PA.","https://doi.org/10.2118/1340-PA","Empirical; benchmark pending"],
+ ["Beggs–Brill","Beggs, H.D. and Brill, J.P. (1973). A Study of Two-Phase Flow in Inclined Pipes. SPE-4007-PA.","https://doi.org/10.2118/4007-PA","Experimental implementation; rough-pipe extension"],
+ ["Haaland","Haaland, S.E. (1983). Simple and Explicit Formulas for the Friction Factor in Turbulent Pipe Flow.","https://doi.org/10.1115/1.3240948","Analytical and numerical checks"],
+ ["Arps","Arps, J.J. (1945). Analysis of Decline Curves.","https://doi.org/10.2118/945228-G","Analytical checks"],
+ ["Material balance","Havlena, D. and Odeh, A.S. (1963). The Material Balance as an Equation of a Straight Line.","https://doi.org/10.2118/559-PA","Simplified tank model"],
+ ["Archie","Archie, G.E. (1942). The Electrical Resistivity Log as an Aid in Determining Some Reservoir Characteristics.","https://doi.org/10.2118/942054-G","Clean formations only"],
+ ["PR EOS","Peng, D.Y. and Robinson, D.B. (1976). A New Two-Constant Equation of State.","https://doi.org/10.1021/i160057a011","Experimental flash; stability pending"],
+ ["Joshi horizontal PI","Joshi, S.D. (1988). Augmentation of Well Productivity With Slant and Horizontal Wells.","https://doi.org/10.2118/15375-PA","Experimental; benchmark pending"],
+ ["Gas pseudopressure","Al-Hussainy, R., Ramey, H.J. and Crawford, P.B. (1966). The Flow of Real Gases Through Porous Media.","https://doi.org/10.2118/1243-A-PA","Constant Z assumption"],
+ ["Hagedorn–Brown","Hagedorn, A.R. and Brown, K.E. (1965). Experimental Study of Pressure Gradients Occurring During Continuous Two-Phase Flow in Small-Diameter Vertical Conduits.","https://doi.org/10.2118/940-PA","Planned"],
+ ["Pressure derivative","Bourdet, D. et al. (1989). Use of Pressure Derivative in Well-Test Interpretation.","https://doi.org/10.2118/12777-PA","Planned"],
+ ["Black-oil simulation","Odeh, A.S. (1981). Comparison of Solutions to a Three-Dimensional Black-Oil Reservoir Simulation Problem.","https://doi.org/10.2118/9723-PA","Planned OPM benchmark"]
+]

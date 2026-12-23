@@ -1,0 +1,42 @@
+PASS Notebook composite Vogel AOFP
+PASS Bubble-point continuity
+PASS IPR inverse across pressure range
+PASS Saturated reservoir IPR
+PASS Zero and laminar friction
+PASS Static vertical hydrostatic solution
+PASS Horizontal pipe gravity is zero
+PASS Laminar Darcy pressure loss matches Hagen–Poiseuille
+PASS Nodal operating residual
+PASS Nodal no natural flow
+PASS PVT saturation continuity and Rs cap
+PASS Beggs–Brill horizontal single-liquid limit
+PASS Beggs–Brill pressure traverse step refinement (synthetic)
+PASS Exponential decline analytic cumulative
+PASS Harmonic and constant decline
+PASS Material balance simple synthetic case
+PASS Archie known saturation
+PASS PR cubic roots
+PASS PR synthetic flash fugacity and mass residual
+PASS Minimum curvature vertical segment
+PASS Reject invalid root, pressure, and saturation
+PASS Default model: pvt
+PASS Default model: ipr
+PASS Default model: nodal
+PASS Default model: vlp
+PASS Default model: decline
+PASS Default model: mbe
+PASS Default model: volumetrics
+PASS Default model: archie
+PASS Default model: pseudopressure
+PASS Default model: flash
+PASS Default model: horizontal
+PASS Default model: trajectory
+
+33 passed, 0 failed
+PASS PHP lint for every PHP script
+PASS JavaScript syntax checks
+PASS manifest and icon dimensions; generated mobile navigation HTML
+PASS mocked service worker: static allowlist; no POST or private resource caching; network-only navigation and offline fallback
+NOT TESTED browser installation and real service worker: Chromium local navigation blocked by environment policy
+NOT TESTED Android native build / device test: SDK/Gradle unavailable
+NOT TESTED MySQL integration: driver/server unavailable

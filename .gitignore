@@ -1,0 +1,5 @@
+/storage/config.php
+/storage/install-*
+.env
+*.sql.gz
+*.log

@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Oil Pixels — Petroleum Engineering",
+  "short_name": "Oil Pixels",
+  "description": "Open petroleum engineering and production surveillance suite",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#0d1721",
+  "theme_color": "#111e29",
+  "orientation": "any",
+  "icons": [
+    {"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Engineering workbench", "short_name": "Engineering", "url": "./index.php?page=models"},
+    {"name": "Production surveillance", "short_name": "Production", "url": "./index.php?page=production"},
+    {"name": "Saved calculations", "short_name": "History", "url": "./index.php?page=runs"}
+  ]
+}

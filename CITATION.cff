@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: Please cite this software and the original engineering publications used by each model.
+title: Oil Pixels - Open Petroleum Engineering Suite
+version: 0.1.1-mobile-alpha
+license: MIT
+authors:
+  - name: Oil Pixels contributors
